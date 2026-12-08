@@ -15,6 +15,13 @@ Cada deck fue resumido a partir del material original de la clase, conservando s
 
 | Clase | Tema | PDF | Fuente |
 |---|---|---|---|
+| 01 | Introducción y método de seguridad | [01-introduccion.pdf](Clase01/01-introduccion.pdf) | `Clase01/introduction.md` |
+| 02 | Separación de privilegios y OKWS | [02-okws.pdf](Clase02/02-okws.pdf) | `Clase02/okws.md` |
+| 03 | Linux containers y máquinas virtuales | [03-containers-vms.pdf](Clase03/03-containers-vms.pdf) | `Clase03/linux-containers-and-vms.md` |
+| 04 | Firecracker y aislamiento con VMs | [04-firecracker.pdf](Clase04/04-firecracker.pdf) | `Clase04/firecracker.md` |
+| 05 | Arquitectura de seguridad de Google | [05-google-infrastructure.pdf](Clase05/05-google-infrastructure.pdf) | `Clase05/google-infrastructure.md` |
+| 06 | Separación de privilegios en OpenSSH | [06-openssh.pdf](Clase06/06-openssh.pdf) | `Clase06/openssh.md` |
+| 07 | WebAssembly y SFI | [07-wasm.pdf](Clase07/07-wasm.pdf) | `Clase07/wasm.md` |
 | 08 | Buffer overflows | [08-buffer-overflow.pdf](Clase08/08-buffer-overflow.pdf) | `Clase08/buffer-overflow.md` |
 | 09 | RLBox y sandboxing de bibliotecas | [09-rlbox.pdf](Clase09/09-rlbox.pdf) | `Clase09/rlbox-revised.md` |
 | 10 | Hardware confiable y BitLocker | [10-trusted-hardware.pdf](Clase10/10-trusted-hardware.pdf) | `Clase10/trusted-hardware.md` |
@@ -45,11 +52,13 @@ El banco sigue el formato de la Interrogación 2: escenario concreto, adversario
 
 | Lab | Tema | PDF |
 |---|---|---|
+| 01 | Análisis de seguridad: activos, política, mecanismos y brechas | [01-analisis-seguridad.pdf](Laboratorios/Lab01/01-analisis-seguridad.pdf) |
+| 02 | Separación de privilegios y sandboxing del lado del servidor | [02-privilege-separation.pdf](Laboratorios/Lab02/02-privilege-separation.pdf) |
 | 03 | Buffer overflow en `zookws`: shellcode, bypass de NX y parche | [03-buffer-overflow.pdf](Laboratorios/Lab03/03-buffer-overflow.pdf) |
 | 04 | Browser security: XSS, phishing y gusano de perfiles | [04-browser-security.pdf](Laboratorios/Lab04/04-browser-security.pdf) |
 | 05 | Seguridad en sistemas de IA: OpenClaw y Andes Health Analytics | [05-openclaw-security.pdf](Laboratorios/Lab05/05-openclaw-security.pdf) |
 
-El Lab 03 refleja la solución real entregada (`lab1-handin.tar.gz`), incluidos los offsets, exploits y problemas encontrados. Los Lab 04 y 05 son **soluciones de referencia** construidas a partir de los enunciados, porque no había una entrega local disponible; están rotuladas como tales en la portada.
+El Lab 03 refleja la solución real entregada (`lab1-handin.tar.gz`), incluidos los offsets, exploits y problemas encontrados. Los Labs 01, 02, 04 y 05 son **soluciones de referencia** construidas a partir de los enunciados, porque no había una entrega local disponible; están rotuladas como tales en la portada.
 
 ## Estructura
 
@@ -59,19 +68,19 @@ El Lab 03 refleja la solución real entregada (`lab1-handin.tar.gz`), incluidos 
 ├── build.ps1
 ├── assets/
 │   ├── hero-background.svg
-│   ├── clase08/
-│   ├── clase10/
+│   ├── clase01/
 │   └── ...
-├── Clase08/
-│   ├── 08-buffer-overflow.md
-│   └── 08-buffer-overflow.pdf
-├── Clase09/
-│   └── ...
+├── Clase01/
+│   ├── 01-introduccion.md
+│   └── 01-introduccion.pdf
+├── ...
 ├── Clase22/
 ├── Interrogacion2/
 │   ├── banco-preguntas-interrogacion2.md
 │   └── banco-preguntas-interrogacion2.pdf
 └── Laboratorios/
+    ├── Lab01/
+    ├── Lab02/
     ├── Lab03/
     ├── Lab04/
     └── Lab05/
